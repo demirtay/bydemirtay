@@ -12,10 +12,11 @@
 <p>Uygulama hesap açtırmaz; ad, e-posta ya da telefon numarası istemez. Eklediğin kıyafet fotoğrafları ve bilgileri (tür, renk, marka, beden, kumaş, fiyat), kendi fotoğrafın, beden ve boy bilgin, tarz tercihlerin, kombin takvimin ve beğenilerin yalnız telefonunda saklanır. Bize ya da başka bir sunucuya gönderilmez; geliştirici bu bilgileri göremez.</p>
 <h2>Yapay zekâ telefonda çalışır</h2>
 <p>Kıyafet tanıma, arka plan silme, etiket okuma ve takı provası telefonunun içinde yapılır. Fotoğrafların hiçbir yapay zekâyı eğitmek için kullanılmaz. Etiket fotoğrafları ve mağaza ekran görüntüleri yalnız okunur; kendileri saklanmaz.</p>
+<p>Etiket okuma için Google ML Kit kullanılır; o da telefonda çalışır. ML Kit fotoğrafını ya da okunan yazıyı Google'a göndermez. Yalnız teknik tanılama bilgisi gönderir: telefon modeli ve sistem sürümü, uygulama sürümü, hız ölçümleri, hata kodları ve kuruluma özel, seni tanımlamaya yönelik olmayan bir kimlik. Bu bilgi şifreli gönderilir ve Google tarafından hizmeti iyileştirmek için kullanılır. Ayrıntı: <a href="https://developers.google.com/ml-kit/android-data-disclosure">https://developers.google.com/ml-kit/android-data-disclosure</a></p>
 <h2>Konum (isteğe bağlı)</h2>
 <p>Hava durumuna göre kombin önerebilmek için izin verirsen yaklaşık konumun (yaklaşık 1 km'ye yuvarlanmış) Open-Meteo hava servisine (Almanya) gönderilir. Konumun saklanmaz. İzin vermezsen şehrini elle seçebilirsin; o zaman yalnız şehrin koordinatı gönderilir. Bu izni istediğin zaman Profil → Gizlilik ve izinler bölümünden kapatabilirsin. Open-Meteo'nun gizlilik bilgisi: <a href="https://open-meteo.com/en/terms">https://open-meteo.com/en/terms</a></p>
 <h2>Reklam, izleme, satış</h2>
-<p>Uygulamada reklam, analiz aracı ya da izleme yoktur. Bilgilerin satılmaz, kimseyle paylaşılmaz.</p>
+<p>Uygulamada reklam, analiz aracı ya da izleme yoktur (yukarıdaki ML Kit tanılama bilgisi dışında). Bilgilerin satılmaz, kimseyle paylaşılmaz.</p>
 <h2>Yedek</h2>
 <p>Yedek dosyası aldığında dosyanın nereye kaydedileceğini sen seçersin (ör. telefonun, Google Drive). Bu dosya bize gönderilmez.</p>
 <h2>Silme</h2>
@@ -34,10 +35,11 @@
 <p>The app does not ask you to create an account and does not ask for your name, email or phone number. The clothing photos and details you add (type, colour, brand, size, fabric, price), your own photo, your size and height, style preferences, outfit calendar and likes are stored only on your phone. They are not sent to us or to any server; the developer cannot see them.</p>
 <h2>The AI runs on your phone</h2>
 <p>Clothing recognition, background removal, label reading and jewellery try-on happen on your phone. Your photos are never used to train any AI. Photos of care labels and shop screenshots are only read; they are not stored themselves.</p>
+<p>Label reading uses Google ML Kit, which also runs on your phone. ML Kit does not send your photo or the recognised text to Google. It only sends technical diagnostic data: device model and OS version, app version, performance metrics, error codes and a per-installation identifier that is not intended to identify you. This data is encrypted in transit and used by Google to improve the service. Details: <a href="https://developers.google.com/ml-kit/android-data-disclosure">https://developers.google.com/ml-kit/android-data-disclosure</a></p>
 <h2>Location (optional)</h2>
 <p>If you allow it, your approximate location (rounded to about 1 km) is sent to the Open-Meteo weather service (Germany) to suggest outfits for the weather. Your location is not stored. If you don't allow it, you can pick your city by hand; then only the city's coordinates are sent. You can turn this off at any time in Profile → Privacy and permissions. Open-Meteo terms: <a href="https://open-meteo.com/en/terms">https://open-meteo.com/en/terms</a></p>
 <h2>Ads, tracking, selling</h2>
-<p>The app has no ads, no analytics and no tracking. Your information is not sold or shared with anyone.</p>
+<p>The app has no ads, no analytics and no tracking (apart from the ML Kit diagnostic data above). Your information is not sold or shared with anyone.</p>
 <h2>Backups</h2>
 <p>When you create a backup file, you choose where it is saved (for example your phone or Google Drive). The file is not sent to us.</p>
 <h2>Deletion</h2>
